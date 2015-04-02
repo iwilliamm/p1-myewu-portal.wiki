@@ -11,21 +11,33 @@
 Who's using 50 Words.
 
 ## User Flow
+What are tasks a user needs to do? 
 
-### Canvas
-1. calendar - due - calendar 
-2. Assignment Submit - 
-3. Due - Open calendar - print 
- 
+### Checking to See What's Due? 
+1. View Calendar
+2. Calendar Displays
+  - due dates
 
-### Employee
-1. Input Hours 
-2. review 
-3. submit 
+
+### Filling out time for Employee
+1. View Calendar
+2. Calendar displays 
+3. input schedule 
+ - input for the week.
+ - is it the same every month or Till end of quarter? - Auto fill calendar 
 
 ### Personal
 1. Pay
-2. Change
-3. Check - fin aid - 
+  - card on file?
+  - input information - remember card? 
+  - review 
+  - submit 
+2. Change information 
+ - address - for example 
+ - input - submit 
+3. Check 
+ - fin aid ---- check if  
+ - alerts 
+ - contact
 
 
